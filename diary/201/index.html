@@ -513,5 +513,26 @@ footer .legal{color:rgba(255,255,255,.8);text-decoration:underline;text-underlin
 })();
 </script>
 <script src="/assets/analytics.js"></script>
+<script>
+(function () {
+  try {
+    var a = document.querySelector(".player audio");
+    if (!a) return;
+    var sent = false;
+    a.addEventListener("play", function () {
+      if (sent || typeof window.gtag !== "function") return;
+      sent = true;
+      var q = new URLSearchParams(location.search), src = q.get("utm_source") || "";
+      if (!src) { try { src = document.referrer ? new URL(document.referrer).hostname : ""; } catch (e) {} }
+      var m = location.pathname.match(/\/diary\/(\d+)/);
+      window.gtag("event", "diary_audio_play", {
+        source: src || "direct",
+        utm_content: q.get("utm_content") || "",
+        episode: m ? m[1] : ""
+      });
+    });
+  } catch (e) { /* no-op */ }
+})();
+</script>
 </body>
 </html>
