@@ -953,6 +953,14 @@ a.card:hover{transform:translateY(-2px);box-shadow:0 18px 34px -18px rgba(28,52,
 .card-try.pod-btns{margin-top:0;padding:0 18px 18px}
 .card-try .pod-sp{line-height:1.35;text-wrap:balance}
 .card-try .pod-sp svg{width:13px;height:13px;flex:none}
+/* 2026-12-08 お試し2品（見出し＋1行＋既存ピル）。新色・新フォントなし */
+.card-try2{display:grid;grid-template-columns:1fr;gap:12px;max-width:760px;margin:18px auto 0}
+.card-try2 .try-item{display:flex;flex-direction:column;background:var(--paper-2);border:1px solid var(--paper-edge);border-radius:16px;box-shadow:0 12px 26px -18px rgba(28,52,70,.3);padding:16px 18px 18px}
+.card-try2 h4{font-size:14px;font-weight:700;line-height:1.35;color:var(--ink);margin:0}
+.card-try2 .try-item>p{font-size:12.5px;line-height:1.55;color:var(--ink-soft);margin:4px 0 12px;flex:1}
+.card-try2 .card-try.pod-btns{padding:0}
+.card-try2 .try-note{grid-column:1/-1;text-align:center;font-size:11px;line-height:1.5;color:var(--ink-soft);margin:0}
+@media(max-width:860px){.card-try2{max-width:430px}}
 
 /* 数値帯（§3-0）罫線上下＋4カラム＋大きなセリフ数字。内容と並びは不変 */
 .stats{display:flex;flex-wrap:wrap;justify-content:center;margin:52px auto 0;max-width:920px;
@@ -1571,7 +1579,6 @@ a.card:hover{transform:translateY(-2px);box-shadow:0 18px 34px -18px rgba(28,52,
       </div>
     </a>
     <!-- 2026-10-08 Etsy見本 4494854575（1話・音声＋本文PDF＋英訳PDF任意）へ直結。価格語は出さない -->
-    <div class="pod-btns card-try"><a class="pod-sp" href="https://www.etsy.com/listing/4494854575" target="_blank" rel="noopener" data-oa-event="buy_etsy_sample" data-etsy-listing="4494854575">Try one Tokyo diary with English translation<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a></div>
     </div>
     <!-- 【2026-07-29】amazon.com の検索リンク（米国固定）→ /go/amazon/ へ。
          ブラウザ言語で各国ストア（co.jp/co.uk/de/fr/ca/com.au/it/es・既定.com）へ振り分ける。
@@ -1599,6 +1606,15 @@ a.card:hover{transform:translateY(-2px);box-shadow:0 18px 34px -18px rgba(28,52,
       </div>
     </a>
     
+  </div>
+  <!-- 2026-12-08 Etsy お試し1品（50文フラッシュカード＝4499666202。日記1日分PDF枠は重複のため削除）。価格語と日記ページへのリンクは出さない -->
+  <div class="card-try2">
+    <div class="try-item">
+      <h4>50 diary sentences with native audio</h4>
+      <p>Tap a sentence, hear it, say it back. Works in your browser, no app.</p>
+      <div class="pod-btns card-try"><a class="pod-sp" href="https://www.etsy.com/listing/4499666202?utm_source=lp&amp;utm_medium=site&amp;utm_campaign=etsy_trial_1208" target="_blank" rel="noopener" data-oa-event="buy_etsy_fc50" data-etsy-listing="4499666202">See the 50 sentences<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a></div>
+    </div>
+    <p class="try-note">Digital downloads made from the daily episodes on this site &middot; Beginner to intermediate (JLPT N5&ndash;N3)</p>
   </div>
 </div></section>
 
