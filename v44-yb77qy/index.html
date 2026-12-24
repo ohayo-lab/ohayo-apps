@@ -235,16 +235,16 @@ html,body { height:100%; background:var(--dark); font-family:'DM Sans',sans-seri
 </div>
 <script>
 const cards = [
-  { kanji:"私は、今55歳なんですが、最近、人生の折り返し地点を意識するようになりました。", hira:"わたしは、いまごじゅうごさいなんですが、さいきん、じんせいのおりかえしちてんをいしきするようになりました。", en:"I'm 55 now, and recently I've become conscious of the halfway point of my life.", audio:"f44_01.AAC" },
+  { kanji:"私は、今55歳なんですが、最近、人生の折り返し地点を意識するようになりました。", hira:"わたしは、いまごじゅうごさいなんですが、さいきん、じんせいのおりかえしちてんをいしきするようになりました。", en:"I’m 55 now, and lately I’ve been thinking about the halfway point in my life.", audio:"f44_01.AAC" },
   { kanji:"皆さんは、人生の次のステージをどんなふうに生きていくか、考えることはありますか？", hira:"みなさんは、じんせいのつぎのすてーじをどんなふうにいきていくか、かんがえることはありますか？", en:"Do you ever think about how you'll live the next stage of your life?", audio:"f44_02.AAC" },
-  { kanji:"昨日の日記で話した人生の計画についての続きです。", hira:"きのうのにっきではなした、じんせいのけいかくについてのつづきです。", en:"This is a continuation of what I talked about in yesterday's diary entry about my life plans.", audio:"f44_03.AAC" },
-  { kanji:"ここ最近、どんな生き方をするのか、何をしたいのかをじっくり考えてばかりいます。", hira:"ここさいきん、どんないきかたをするのか、なにをしたいのかをじっくりかんがえてばかりいます。", en:"Lately, I keep thinking carefully about what kind of life I want to live and what I want to do.", audio:"f44_04.AAC" },
+  { kanji:"昨日の日記で話した人生の計画についての続きです。", hira:"きのうのにっきではなした、じんせいのけいかくについてのつづきです。", en:"I want to pick up where I left off yesterday, when I wrote about my plans for the future.", audio:"f44_03.AAC" },
+  { kanji:"ここ最近、どんな生き方をするのか、何をしたいのかをじっくり考えてばかりいます。", hira:"ここさいきん、どんないきかたをするのか、なにをしたいのかをじっくりかんがえてばかりいます。", en:"Lately, I’ve been giving a lot of thought to how I want to live and what I want to do.", audio:"f44_04.AAC" },
   { kanji:"この前、パソコンの整理をしていたら、昔書いていたブログが出てきました。", hira:"このまえ、ぱそこんのせいりをしていたら、むかしかいていたぶろぐがでてきました。", en:"The other day, while I was organizing my computer, I came across a blog I used to write a long time ago.", audio:"f44_05.AAC" },
-  { kanji:"もういらないと思って削除する前に開いてみて、びっくりしました。", hira:"もういらないとおもってさくじょするまえにひらいてみて、びっくりしました。", en:"I thought I didn't need it anymore, but before deleting it I tried opening it, and it surprised me.", audio:"f44_06.AAC" },
+  { kanji:"もういらないと思って削除する前に開いてみて、びっくりしました。", hira:"もういらないとおもってさくじょするまえにひらいてみて、びっくりしました。", en:"I was about to delete it because I thought I didn’t need it anymore. But then I opened it and got quite a surprise.", audio:"f44_06.AAC" },
   { kanji:"昨日は、書類の整理をしました。", hira:"きのうは、しょるいのせいりをしました。", en:"Yesterday, I sorted out my papers.", audio:"f44_07.AAC" },
-  { kanji:"まだまだ断捨離は続きますが、次のステージに向けて、新しい一歩を進められた気がします。", hira:"まだまだだんしゃりはつづきますが、つぎのすてーじにむけて、あたらしいいっぽをすすめられたきがします。", en:"I still have a lot more decluttering to do, but I feel like I've taken a new step toward the next stage.", audio:"f44_08.AAC" },
+  { kanji:"まだまだ断捨離は続きますが、次のステージに向けて、新しい一歩を進められた気がします。", hira:"まだまだだんしゃりはつづきますが、つぎのすてーじにむけて、あたらしいいっぽをすすめられたきがします。", en:"I’ve still got plenty of decluttering to do, but I feel like I’ve taken a step toward that next chapter.", audio:"f44_08.AAC" },
   { kanji:"昨日、クローゼットの整理をしていました。", hira:"きのう、くろーぜっとのせいりをしていました。", en:"Yesterday, I was organizing my closet.", audio:"f44_09.AAC" },
-  { kanji:"今使っていないものは全て処分しようという心持ちで、一つ一つ丁寧に仕分けしていました。", hira:"いまつかっていないものはすべてしょぶんしようというこころもちで、ひとつひとつていねいにしわけしていました。", en:"With the mindset of getting rid of everything I'm not using now, I was carefully sorting things out one by one.", audio:"f44_10.AAC" }
+  { kanji:"今使っていないものは全て処分しようという心持ちで、一つ一つ丁寧に仕分けしていました。", hira:"いまつかっていないものはすべてしょぶんしようというこころもちで、ひとつひとつていねいにしわけしていました。", en:"I’d decided to get rid of everything I wasn’t using, so I went through my things carefully, one by one.", audio:"f44_10.AAC" }
 ];
 let current=0, hiraVisible=false, enVisible=false, audioObj=null;
 let deferredPrompt = null;

@@ -236,15 +236,15 @@ html,body { height:100%; background:var(--dark); font-family:'DM Sans',sans-seri
 <script>
 const cards = [
   { kanji:"今日は、友達と韓国料理を食べに行く約束をしていました。", hira:"きょうは、ともだちとかんこくりょうりをたべにいくやくそくをしていました。", en:"Today, I had plans to go eat Korean food with a friend.", audio:"f45_01.AAC" },
-  { kanji:"予約をしていても待つと言われている人気の韓国料理屋さんに、待つことなく入ることができました。", hira:"よやくをしていてもまつといわれているにんきのかんこくりょうりやさんに、まつことなくはいることができました。", en:"We were able to get into a popular Korean restaurant without waiting at all, where they say you have to wait even with a reservation.", audio:"f45_02.AAC" },
-  { kanji:"今日は朝から秋晴れで、空が真っ青でした。", hira:"きょうはあさからあきばれで、そらがまっさおでした。", en:"Today it was clear autumn weather from the morning, and the sky was a deep blue.", audio:"f45_03.AAC" },
+  { kanji:"予約をしていても待つと言われている人気の韓国料理屋さんに、待つことなく入ることができました。", hira:"よやくをしていてもまつといわれているにんきのかんこくりょうりやさんに、まつことなくはいることができました。", en:"They say you have to wait at this popular Korean restaurant even with a reservation, but we walked right in.", audio:"f45_02.AAC" },
+  { kanji:"今日は朝から秋晴れで、空が真っ青でした。", hira:"きょうはあさからあきばれで、そらがまっさおでした。", en:"It was a beautiful, clear autumn morning with a deep blue sky.", audio:"f45_03.AAC" },
   { kanji:"家に帰ってからは、少しお昼寝をして、のんびり過ごしました。", hira:"いえにかえってからはすこしおひるねをして、のんびりすごしました。", en:"After I got home, I took a little nap and had a relaxing time.", audio:"f45_04.AAC" },
   { kanji:"今朝の天気予報では、時々雨が降るかもしれないと言っていました。", hira:"けさのてんきよほうでは、ときどきあめがふるかもしれないといっていました。", en:"This morning's weather forecast said it might rain occasionally.", audio:"f45_05.AAC" },
-  { kanji:"でも外を見ると、時々の雨ではなく、完全に雨です。", hira:"でもそとをみると、ときどきのあめではなく、かんぜんにあめです。", en:"But looking outside, it's not occasional rain, it's full-on rain.", audio:"f45_06.AAC" },
-  { kanji:"私たち日本人はお風呂に入る文化があります。", hira:"わたしたちにほんじんはおふろにはいるぶんかがあります。", en:"We Japanese have a culture of taking baths.", audio:"f45_07.AAC" },
-  { kanji:"最近、お風呂で読むための本を並べた場所を作りました。", hira:"さいきん、おふろでよむためのほんをならべたばしょをつくりました。", en:"Recently, I made a spot with books lined up for reading in the bath.", audio:"f45_08.AAC" },
-  { kanji:"ついこの間、友達と韓国料理を食べに行ったばかりなのに、また今日も、会社の人と、仕事の後に韓国料理を食べに行きました。", hira:"ついこのあいだ、ともだちとかんこくりょうりをたべにいったばかりなのに、またきょうも、かいしゃのひとと、しごとのあとにかんこくりょうりをたべにいきました。", en:"Even though I had just gone to eat Korean food with a friend the other day, today I had Korean food again with my coworkers after work.", audio:"f45_09.AAC" },
-  { kanji:"今回は会社の近くのお店で、何回食べに行ってもおいしいなぁと思っているお店です。", hira:"こんかいはかいしゃのちかくのおみせで、なんかいたべにいってもおいしいなぁとおもっているおみせです。", en:"This time, we went to a place near the office that I think is delicious every time I go.", audio:"f45_10.AAC" }
+  { kanji:"でも外を見ると、時々の雨ではなく、完全に雨です。", hira:"でもそとをみると、ときどきのあめではなく、かんぜんにあめです。", en:"But when I look outside, it’s raining steadily. So much for “on and off”!", audio:"f45_06.AAC" },
+  { kanji:"私たち日本人はお風呂に入る文化があります。", hira:"わたしたちにほんじんはおふろにはいるぶんかがあります。", en:"In Japan, soaking in the bath is part of our culture.", audio:"f45_07.AAC" },
+  { kanji:"最近、お風呂で読むための本を並べた場所を作りました。", hira:"さいきん、おふろでよむためのほんをならべたばしょをつくりました。", en:"I recently set aside a spot to line up the books I read in the bath.", audio:"f45_08.AAC" },
+  { kanji:"ついこの間、友達と韓国料理を食べに行ったばかりなのに、また今日も、会社の人と、仕事の後に韓国料理を食べに行きました。", hira:"ついこのあいだ、ともだちとかんこくりょうりをたべにいったばかりなのに、またきょうも、かいしゃのひとと、しごとのあとにかんこくりょうりをたべにいきました。", en:"I’d just gone out for Korean food with a friend the other day, and today I went out for it again after work, this time with a coworker.", audio:"f45_09.AAC" },
+  { kanji:"今回は会社の近くのお店で、何回食べに行ってもおいしいなぁと思っているお店です。", hira:"こんかいはかいしゃのちかくのおみせで、なんかいたべにいってもおいしいなぁとおもっているおみせです。", en:"This time we went to a place near the office. The food’s delicious every time I go.", audio:"f45_10.AAC" }
 ];
 let current=0, hiraVisible=false, enVisible=false, audioObj=null;
 let deferredPrompt = null;
