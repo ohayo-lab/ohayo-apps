@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>July 12 · OHAYO NIHONGO</title>
+<style>
+body{background:#fbf8ef;color:#112e46;margin:0;font:17px/1.5 system-ui}main{max-width:31rem;padding:32px 20px;margin:auto}header{color:#125778;font-size:13px;letter-spacing:.14em;font-weight:750;border-bottom:1px solid #b0c8cc;padding-bottom:16px}h1{font:normal 2.2rem/1.14 Georgia;margin:12px 0 24px}small{display:block;margin-top:26px;color:#ac4000;font-weight:bold}audio{width:100%}section{display:flex;gap:6px;margin:16px 0 26px;flex-wrap:wrap}button{color:#104f70;background:white;border:1px solid #104f70;border-radius:8px;min-height:44px;flex:auto;padding:4px 8px;font:inherit}button[aria-pressed=true]{background:#104f70;color:white}details{border-left:3px solid #ee972b;padding-left:14px}summary{font-weight:bold;cursor:pointer}p:lang(ja){line-height:1.8}footer{margin-top:24px;font-size:.9rem;color:#475563}
+</style><main><header>OHAYO NIHONGO　/　DIARY READER</header><small>JULY 12, 2026　·　10 SECONDS</small><h1>A Crow Kicked Me in the Head This Morning</h1>
+<audio controls preload="metadata" src="july.mp3"></audio>
+<section aria-label="Playback options"><button data-rate="0.5" aria-pressed="false">0.5×</button><button data-rate="0.75" aria-pressed="false">0.75×</button><button data-rate="1" aria-pressed="true">1×</button><button id="loop" aria-pressed="false">Repeat</button></section>
+<p>Listen for <i>karasu</i> (crow). Then try saying it a beat behind me.</p>
+<details><summary>Read along</summary><p lang="ja">振り向いたらカラスが大きな口を開けてグァーと鳴いているんです。</p><p lang="ja">ふりむいたらからすがおおきなくちをあけてぐぁーとないているんです。</p><p>I turned around and there was a crow, its beak wide open, going “Gwaa!”</p></details>
+<footer>For all 31 recordings, see Audio Access on the last page of the July book.</footer></main>
+<script>
+const a=document.querySelector('audio'),buttons=document.querySelectorAll('[data-rate]'),repeat=document.querySelector('#loop');
+buttons.forEach(b=>b.onclick=()=>{a.defaultPlaybackRate=a.playbackRate=Number(b.dataset.rate)});
+a.onratechange=()=>buttons.forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.rate)===a.playbackRate));
+repeat.onclick=()=>{a.loop=!a.loop;repeat.setAttribute('aria-pressed',a.loop);if(a.loop&&a.paused)a.play()};
+</script></html>
